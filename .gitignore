@@ -1,9 +1,64 @@
-node_modules
-frontend/.next/
-backend/venv/
-backend/.venv/
-backend/.env
-backend/__pycache__/
-**/*.pyc
-.DS_Store
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+ENV/
+
+# ========================
+# Node / Next.js
+# ========================
+node_modules/
+.next/
+.nuxt/
+out/
+dist/
+.cache/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+
+# ========================
+# ChromaDB / Vector DB
+# ========================
+/tmp/rag_vectordb/
+chroma_db/
+*.db
+
+# ========================
+# OS & Editor
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
